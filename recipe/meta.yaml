@@ -3,7 +3,7 @@
 
 package:
   name: r-agricolae
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c5ade90ee23299de1d20e93406d9f4cb39bd92c51094e29306ec74baa1b34a7d
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
